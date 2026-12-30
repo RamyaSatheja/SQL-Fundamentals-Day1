@@ -1,0 +1,4 @@
+-- SQL Fundamentals - Day 2
+-- Topic: SQL Joins
+-- Tasks: INNER JOIN, LEFT JOIN, RIGHT JOIN,
+-- FULL OUTER JOIN, SELF JOIN, and table aliases
