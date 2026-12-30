@@ -1,0 +1,11 @@
+order_id,customer_name,city,product,amount,status,email
+101,Rahul,Bengaluru,Laptop,55000.0,Completed,rahul@gmail.com
+102,Priya,Mumbai,Mobile,25000.0,Pending,priya@gmail.com
+103,Amit,Delhi,Headphones,2000.0,Completed,
+104,Sneha,Bengaluru,Tablet,18000.0,Pending,sneha@gmail.com
+105,Karan,Chennai,Laptop,60000.0,Completed,karan@gmail.com
+106,Neha,Mumbai,Mobile,15000.0,Cancelled,
+107,Arjun,Pune,Keyboard,3000.0,Completed,arjun@gmail.com
+108,Pooja,Delhi,Monitor,12000.0,Pending,pooja@gmail.com
+109,Rohan,Bengaluru,Mouse,1000.0,Completed,rohan@gmail.com
+110,Ananya,Chennai,Tablet,22000.0,Pending,ananya@gmail.com

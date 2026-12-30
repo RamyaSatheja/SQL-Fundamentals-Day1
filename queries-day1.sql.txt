@@ -1,0 +1,39 @@
+
+-- Week 1 Day 1: SQL Fundamentals
+
+-- 1. SELECT all records
+SELECT * FROM sales;
+
+-- 2. SELECT specific columns
+SELECT customer_name, amount FROM sales;
+
+-- 3. WHERE condition
+SELECT * FROM sales WHERE amount > 30000;
+
+-- 4. AND operator
+SELECT * FROM sales
+WHERE city = 'Bangalore' AND amount > 30000;
+
+-- 5. OR operator
+SELECT * FROM sales
+WHERE city = 'Mumbai' OR city = 'Chennai';
+
+-- 6. NOT operator
+SELECT * FROM sales
+WHERE NOT status = 'Pending';
+
+-- 7. LIKE operator
+SELECT * FROM sales
+WHERE customer_name LIKE 'R%';
+
+-- 8. IN operator
+SELECT * FROM sales
+WHERE city IN ('Bangalore', 'Mumbai');
+
+-- 9. BETWEEN operator
+SELECT * FROM sales
+WHERE amount BETWEEN 20000 AND 50000;
+
+-- 10. IS NULL operator
+SELECT * FROM sales
+WHERE email IS NULL;
